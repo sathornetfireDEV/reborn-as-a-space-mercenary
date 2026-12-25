@@ -20,14 +20,14 @@ Forum thread: [Reborn as a Space Mercenary](https://fractalsoftworks.com/forum/i
 ## Dependencies
 
 **Required**
-- [Nexerelin](https://fractalsoftworks.com/forum/index.php?topic=9175.0)
-- [Portrait Changer](https://fractalsoftworks.com/forum/index.php?topic=12782.0)
+- [Nexerelin](https://fractalsoftworks.com/forum/index.php?topic=9175.0) (custom start & faction support)
+- [LazyLib](https://fractalsoftworks.com/forum/index.php?topic=5444.0)
+- [Portrait Changer](https://fractalsoftworks.com/forum/index.php?topic=27381.0)
+- [Arma Armatura](https://fractalsoftworks.com/forum/index.php?topic=18751.0) (Krishna carrier docking)
+- [Combat Chatter](https://fractalsoftworks.com/forum/index.php?topic=10399.0)
 
 **Optional**
-- LunaLib — in-game portrait bar settings
-- Arma Armatura — Krishna carrier docking
-- Combat Chatter
-
+- LunaLib (in-game portrait bar settings tab)
 ## Installation
 
 1. Download the latest `.zip` from [Releases](https://github.com/sathornetfireDEV/reborn-as-a-space-mercenary/releases).
